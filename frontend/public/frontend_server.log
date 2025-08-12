@@ -1,0 +1,627 @@
+::1 - - [06/Aug/2025 01:00:34] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:00:35] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:35] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:00:36] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:00:36] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:36] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:05:36] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:36] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:05:37] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:05:37] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:02] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:02] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:03] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:03] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:04] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:04] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:30] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:42] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:42] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:42] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:43] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:43] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:45] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:45] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:49] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:49] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:49] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:49] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] code 404, message File not found
+::1 - - [06/Aug/2025 01:06:53] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:06:53] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:18] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:09:18] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:18] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:18] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:18] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:19] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:19] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/styles/app.css HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/services/api.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/Header.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/Sidebar.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/SoilQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/UserManagement.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/AirQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/WaterQuality.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/Biodiversity.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/CarbonSink.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] code 404, message File not found
+::1 - - [06/Aug/2025 01:09:37] "GET /src/components/Dashboard.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:09:37] "GET /src/App.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:11:54] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:54] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:11:55] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 01:12:13] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:13] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:14] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:14] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:15] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:15] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:16] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:16] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:54] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:54] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:55] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:55] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:56] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:56] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:57] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:57] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 01:12:58] code 404, message File not found
+::1 - - [06/Aug/2025 01:12:58] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:04] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:04] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:08] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:00:09] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:09] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:27] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:27] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:51] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:51] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:57] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:57] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:58] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:58] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:58] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:58] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:00:59] code 404, message File not found
+::1 - - [06/Aug/2025 22:00:59] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:01:03] code 404, message File not found
+::1 - - [06/Aug/2025 22:01:03] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:01:04] code 404, message File not found
+::1 - - [06/Aug/2025 22:01:04] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:02:23] code 404, message File not found
+::1 - - [06/Aug/2025 22:02:23] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:02:37] code 404, message File not found
+::1 - - [06/Aug/2025 22:02:37] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:02:38] code 404, message File not found
+::1 - - [06/Aug/2025 22:02:38] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:07:13] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:07:42] code 404, message File not found
+::1 - - [06/Aug/2025 22:07:42] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:07:45] code 404, message File not found
+::1 - - [06/Aug/2025 22:07:45] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:08:39] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:09:15] code 404, message File not found
+::1 - - [06/Aug/2025 22:09:15] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:09:16] code 404, message File not found
+::1 - - [06/Aug/2025 22:09:16] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:09:17] code 404, message File not found
+::1 - - [06/Aug/2025 22:09:17] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:09:45] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:13:55] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:13:55] code 404, message File not found
+::1 - - [06/Aug/2025 22:13:55] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:16:17] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:16:17] code 404, message File not found
+::1 - - [06/Aug/2025 22:16:17] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:17:20] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:17:20] "GET /app.css HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:17:20] code 404, message File not found
+::1 - - [06/Aug/2025 22:17:20] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:17:52] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:17:52] code 404, message File not found
+::1 - - [06/Aug/2025 22:17:52] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:17:57] code 404, message File not found
+::1 - - [06/Aug/2025 22:17:57] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:18:45] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:45] code 404, message File not found
+::1 - - [06/Aug/2025 22:18:45] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/Sidebar.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/AirQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/Header.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/SoilQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/UserManagement.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/CarbonSink.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/Dashboard.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/WaterQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:18:47] "GET /src/components/Biodiversity.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:51] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:18:51] code 404, message File not found
+::1 - - [06/Aug/2025 22:18:51] "GET /src/utils/dialog.js HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:22:50] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:22:50] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:22:53] code 404, message File not found
+::1 - - [06/Aug/2025 22:22:53] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:22:53] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:23:00] code 404, message File not found
+::1 - - [06/Aug/2025 22:23:00] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:23:15] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:23:15] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:23:15] code 404, message File not found
+::1 - - [06/Aug/2025 22:23:15] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:24:16] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:16] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:16] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:17] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 22:24:19] code 404, message File not found
+::1 - - [06/Aug/2025 22:24:19] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:25:12] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:25:12] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:25:12] code 404, message File not found
+::1 - - [06/Aug/2025 22:25:12] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:48:16] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:48:17] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:48:23] code 404, message File not found
+::1 - - [06/Aug/2025 22:48:23] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:48:47] code 404, message File not found
+::1 - - [06/Aug/2025 22:48:47] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:48:54] code 404, message File not found
+::1 - - [06/Aug/2025 22:48:54] "GET /api/water-quality HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:49:06] code 404, message File not found
+::1 - - [06/Aug/2025 22:49:06] "GET /api/biodiversity HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:49:08] code 404, message File not found
+::1 - - [06/Aug/2025 22:49:08] "GET /api/carbon-sink HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:49:13] code 404, message File not found
+::1 - - [06/Aug/2025 22:49:13] "GET /api/noise-monitoring HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:49:31] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:49:31] code 404, message File not found
+::1 - - [06/Aug/2025 22:49:31] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 22:50:50] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 22:50:58] code 404, message File not found
+::1 - - [06/Aug/2025 22:50:58] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:03:32] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:03:32] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:03:32] code 404, message File not found
+::1 - - [06/Aug/2025 23:03:32] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:03:51] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:03:51] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:04:04] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:04] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:04] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:22] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:23] code 404, message File not found
+::1 - - [06/Aug/2025 23:04:23] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:04:32] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:32] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:32] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:40] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:04:55] code 404, message File not found
+::1 - - [06/Aug/2025 23:04:55] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:05:15] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:05:15] code 404, message File not found
+::1 - - [06/Aug/2025 23:05:15] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:07:25] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:07:25] code 404, message File not found
+::1 - - [06/Aug/2025 23:07:25] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/Header.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/UserManagement.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/AirQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/Biodiversity.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/SoilQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/WaterQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/CarbonSink.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:47] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:08:54] code 404, message File not found
+::1 - - [06/Aug/2025 23:08:54] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:11:16] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:16] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:16] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] code 404, message File not found
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:19] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:11:19] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:11:20] code 404, message File not found
+::1 - - [06/Aug/2025 23:11:20] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:11:27] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:11:27] code 404, message File not found
+::1 - - [06/Aug/2025 23:11:27] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:13:42] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:13:55] code 404, message File not found
+::1 - - [06/Aug/2025 23:13:55] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:14:19] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:14:19] code 404, message File not found
+::1 - - [06/Aug/2025 23:14:19] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:19:16] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:19:16] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:19:16] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:19:21] code 404, message File not found
+::1 - - [06/Aug/2025 23:19:21] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:20:33] "GET / HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:33] "GET /src/utils/dialog.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:33] "GET /app.css HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/services/api.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/Header.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/UserManagement.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/Sidebar.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/AirQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/SoilQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/WaterQuality.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/Biodiversity.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/CarbonSink.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/App.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] "GET /src/components/Dashboard.js HTTP/1.1" 200 -
+::1 - - [06/Aug/2025 23:20:35] code 404, message File not found
+::1 - - [06/Aug/2025 23:20:35] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:20:41] code 404, message File not found
+::1 - - [06/Aug/2025 23:20:41] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:25:30] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:25:30] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:25:36] code 404, message File not found
+::1 - - [06/Aug/2025 23:25:36] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:36:55] "GET / HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:56] "GET /src/utils/dialog.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:56] code 404, message File not found
+::1 - - [06/Aug/2025 23:36:56] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/Header.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/UserManagement.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/AirQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/SoilQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/WaterQuality.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/Biodiversity.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/CarbonSink.js HTTP/1.1" 304 -
+::1 - - [06/Aug/2025 23:36:57] "GET /src/components/NoiseMonitoring.js HTTP/1.1" 304 -

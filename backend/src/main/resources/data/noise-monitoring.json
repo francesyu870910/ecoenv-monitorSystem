@@ -1,0 +1,144 @@
+{
+    "noiseData": [
+        {
+            "id": "noise_001",
+            "stationId": "noise_station_001",
+            "stationName": "南京新街口交通枢纽监测点",
+            "location": {
+                "latitude": 32.04,
+                "longitude": 118.79,
+                "address": "江苏省南京市中心新街口地区"
+            },
+            "monitorType": "交通噪声", "areaType": "交通干线", "measureTime": "2025-03-15T17:30:00Z",
+            "measurePerson": "王健", "weatherCondition": "晴", "temperature": 15.2, "equivalentLevel": 72.5,
+            "maxLevel": 85.1, "minLevel": 60.3, "dayTimeLevel": 73.1, "nightTimeLevel": 65.8,
+            "noiseLevel": "吵闹", "exceedsStandard": true, "standardLimit": 70.0, "primaryNoiseSource": "交通噪声"
+        },
+        {
+            "id": "noise_002",
+            "stationId": "noise_station_002",
+            "stationName": "苏州观前街商业区监测点",
+            "location": {
+                "latitude": 31.31,
+                "longitude": 120.62,
+                "address": "江苏省苏州市姑苏区观前街"
+            },
+            "monitorType": "环境噪声", "areaType": "商业区", "measureTime": "2025-03-15T14:00:00Z",
+            "measurePerson": "李明华", "weatherCondition": "多云", "temperature": 12.5, "equivalentLevel": 64.8,
+            "maxLevel": 75.2, "minLevel": 55.9, "dayTimeLevel": 65.1, "nightTimeLevel": 56.2,
+            "noiseLevel": "较吵", "exceedsStandard": true, "standardLimit": 60.0, "primaryNoiseSource": "社会生活噪声"
+        },
+        {
+            "id": "noise_003",
+            "stationId": "noise_station_003",
+            "stationName": "无锡太湖花园居民小区监测点",
+            "location": {
+                "latitude": 31.52,
+                "longitude": 120.35,
+                "address": "江苏省无锡市滨湖区太湖花园"
+            },
+            "monitorType": "环境噪声", "areaType": "居住区", "measureTime": "2025-03-14T22:30:00Z",
+            "measurePerson": "张伟", "weatherCondition": "晴", "temperature": -2.0, "equivalentLevel": 48.5,
+            "maxLevel": 55.6, "minLevel": 40.1, "dayTimeLevel": 53.5, "nightTimeLevel": 48.1,
+            "noiseLevel": "较安静", "exceedsStandard": true, "standardLimit": 45.0, "primaryNoiseSource": "社会生活噪声"
+        },
+        {
+            "id": "noise_004",
+            "stationId": "noise_station_004",
+            "stationName": "常州武进工业园区边界",
+            "location": {
+                "latitude": 31.70,
+                "longitude": 119.98,
+                "address": "江苏省常州市武进高新技术产业开发区"
+            },
+            "monitorType": "工业噪声", "areaType": "工业区", "measureTime": "2025-03-14T10:00:00Z",
+            "measurePerson": "赵工", "weatherCondition": "阴", "temperature": 14.8, "equivalentLevel": 63.2,
+            "maxLevel": 71.5, "minLevel": 58.0, "dayTimeLevel": 64.1, "nightTimeLevel": 55.9,
+            "noiseLevel": "较吵", "exceedsStandard": false, "standardLimit": 65.0, "primaryNoiseSource": "工业噪声"
+        },
+        {
+            "id": "noise_005",
+            "stationId": "noise_station_005",
+            "stationName": "扬州瘦西湖公园监测点",
+            "location": {
+                "latitude": 32.41,
+                "longitude": 119.42,
+                "address": "江苏省扬州市瘦西湖风景区"
+            },
+            "monitorType": "环境噪声", "areaType": "居住区", "measureTime": "2025-03-13T15:00:00Z",
+            "measurePerson": "刘女士", "weatherCondition": "晴", "temperature": 19.5, "equivalentLevel": 50.1,
+            "maxLevel": 60.2, "minLevel": 42.8, "dayTimeLevel": 51.3, "nightTimeLevel": 43.5,
+            "noiseLevel": "较安静", "exceedsStandard": false, "standardLimit": 55.0, "primaryNoiseSource": "社会生活噪声"
+        },
+        {
+            "id": "noise_006",
+            "stationId": "noise_station_006",
+            "stationName": "沪宁高速公路旁监测点(苏州段)",
+            "location": {
+                "latitude": 31.30,
+                "longitude": 120.70,
+                "address": "江苏省苏州市G42沪蓉高速旁20米"
+            },
+            "monitorType": "交通噪声", "areaType": "交通干线", "measureTime": "2025-03-13T11:00:00Z",
+            "measurePerson": "交通监测组", "weatherCondition": "多云", "temperature": 21.0, "equivalentLevel": 75.3,
+            "maxLevel": 88.9, "minLevel": 65.2, "dayTimeLevel": 76.1, "nightTimeLevel": 68.5,
+            "noiseLevel": "非常吵闹", "exceedsStandard": true, "standardLimit": 70.0, "primaryNoiseSource": "交通噪声"
+        },
+        {
+            "id": "noise_007",
+            "stationId": "noise_station_007",
+            "stationName": "南京禄口机场起降区监测",
+            "location": {
+                "latitude": 31.74,
+                "longitude": 118.86,
+                "address": "江苏省南京市禄口国际机场附近"
+            },
+            "monitorType": "交通噪声", "areaType": "交通干线", "measureTime": "2025-03-12T14:20:00Z",
+            "measurePerson": "机场环保科", "weatherCondition": "晴", "temperature": 1.5, "equivalentLevel": 78.9,
+            "maxLevel": 95.8, "minLevel": 62.1, "dayTimeLevel": 80.2, "nightTimeLevel": 71.3,
+            "noiseLevel": "非常吵闹", "exceedsStandard": true, "standardLimit": 70.0, "primaryNoiseSource": "航空噪声"
+        },
+        {
+            "id": "noise_008",
+            "stationId": "noise_station_008",
+            "stationName": "南京大学鼓楼校区周边监测点",
+            "location": {
+                "latitude": 32.06,
+                "longitude": 118.78,
+                "address": "江苏省南京市鼓楼区南京大学附近"
+            },
+            "monitorType": "环境噪声", "areaType": "居住区", "measureTime": "2025-03-12T08:30:00Z",
+            "measurePerson": "环保志愿者", "weatherCondition": "晴", "temperature": 12.1, "equivalentLevel": 58.2,
+            "maxLevel": 65.4, "minLevel": 50.1, "dayTimeLevel": 59.8, "nightTimeLevel": 46.3,
+            "noiseLevel": "一般", "exceedsStandard": true, "standardLimit": 55.0, "primaryNoiseSource": "社会生活噪声"
+        },
+        {
+            "id": "noise_009",
+            "stationId": "noise_station_009",
+            "stationName": "江苏省人民医院疗养区监测",
+            "location": {
+                "latitude": 32.05,
+                "longitude": 118.77,
+                "address": "江苏省南京市鼓楼区"
+            },
+            "monitorType": "环境噪声", "areaType": "特殊区域", "measureTime": "2025-03-11T10:00:00Z",
+            "measurePerson": "院方管理人员", "weatherCondition": "阴", "temperature": 18.5, "equivalentLevel": 45.1,
+            "maxLevel": 50.3, "minLevel": 41.2, "dayTimeLevel": 46.3, "nightTimeLevel": 40.1,
+            "noiseLevel": "安静", "exceedsStandard": false, "standardLimit": 50.0, "primaryNoiseSource": "内部活动"
+        },
+        {
+            "id": "noise_010",
+            "stationId": "noise_station_010",
+            "stationName": "南京地铁5号线施工工地夜间监测",
+            "location": {
+                "latitude": 32.02,
+                "longitude": 118.79,
+                "address": "江苏省南京市某在建地铁站工地"
+            },
+            "monitorType": "施工噪声", "areaType": "施工区", "measureTime": "2025-03-10T23:00:00Z",
+            "measurePerson": "夜间巡查队", "weatherCondition": "小雨", "temperature": 14.8, "equivalentLevel": 68.9,
+            "maxLevel": 77.6, "minLevel": 60.2, "dayTimeLevel": 72.5, "nightTimeLevel": 68.9,
+            "noiseLevel": "吵闹", "exceedsStandard": true, "standardLimit": 55.0, "primaryNoiseSource": "施工噪声"
+        }
+    ]
+}

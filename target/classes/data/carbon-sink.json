@@ -1,0 +1,100 @@
+{
+    "carbonSinkData": [
+        {
+            "id": "cs_001",
+            "siteId": "site_cs_001",
+            "siteName": "宜兴竹海风景区碳汇项目",
+            "location": {
+                "latitude": 31.25,
+                "longitude": 119.83,
+                "address": "江苏省无锡市宜兴市"
+            },
+            "ecosystemType": "亚热带竹林",
+            "monitoringArea": 50000.0, "monitorDate": "2024-10-01T00:00:00Z", "monitorPerson": "南京林业大学",
+            "monitorMethod": "样地调查法", "abovegroundBiomass": 150.5, "vegetationCarbonStock": 75.2,
+            "soilCarbonStock": 250.8, "totalCarbonStock": 326.0, "annualCarbonSequestration": 2.5,
+            "forestCoverage": 85.5, "averageTreeHeight": 18.0, "treeDensity": 1200, "carbonSinkLevel": "高",
+            "co2EquivalentSequestration": 9.17
+        },
+        {
+            "id": "cs_002",
+            "siteId": "site_cs_002",
+            "siteName": "江苏沿海湿地恢复监测区",
+            "location": {
+                "latitude": 33.50,
+                "longitude": 120.75,
+                "address": "江苏省盐城市东台市"
+            },
+            "ecosystemType": "滨海湿地",
+            "monitoringArea": 25000.0, "monitorDate": "2024-09-15T00:00:00Z", "monitorPerson": "河海大学环境学院",
+            "monitorMethod": "遥感估算法", "abovegroundBiomass": 25.8, "vegetationCarbonStock": 12.9,
+            "soilCarbonStock": 80.2, "totalCarbonStock": 93.1, "annualCarbonSequestration": 0.8,
+            "forestCoverage": 45.2, "averageTreeHeight": 3.5, "treeDensity": 3000, "carbonSinkLevel": "中",
+            "co2EquivalentSequestration": 2.93
+        },
+        {
+            "id": "cs_003",
+            "siteId": "site_cs_003",
+            "siteName": "长江（南通段）岸线生态修复监测",
+            "location": {
+                "latitude": 32.03,
+                "longitude": 120.89,
+                "address": "江苏省南通市崇川区沿江地带"
+            },
+            "ecosystemType": "河流廊道生态系统",
+            "monitoringArea": 8000.0, "monitorDate": "2025-01-20T00:00:00Z", "monitorPerson": "水利部南京水利科学研究院",
+            "monitorMethod": "综合监测法", "abovegroundBiomass": 90.3, "vegetationCarbonStock": 45.1,
+            "soilCarbonStock": 350.5, "totalCarbonStock": 395.6, "annualCarbonSequestration": 5.1,
+            "forestCoverage": 95.0, "averageTreeHeight": 8.2, "treeDensity": 2500, "carbonSinkLevel": "非常高",
+            "co2EquivalentSequestration": 18.7
+        },
+        {
+            "id": "cs_004",
+            "siteId": "site_cs_004",
+            "siteName": "苏北平原农田碳汇研究",
+            "location": {
+                "latitude": 33.83,
+                "longitude": 118.78,
+                "address": "江苏省宿迁市泗阳县农业示范区"
+            },
+            "ecosystemType": "农田生态系统",
+            "monitoringArea": 10000.0, "monitorDate": "2024-12-10T00:00:00Z", "monitorPerson": "南京农业大学",
+            "monitorMethod": "涡度相关法", "abovegroundBiomass": 15.2, "vegetationCarbonStock": 7.6,
+            "soilCarbonStock": 65.7, "totalCarbonStock": 73.3, "annualCarbonSequestration": 1.2,
+            "forestCoverage": 5.0, "averageTreeHeight": 0.5, "treeDensity": 500000, "carbonSinkLevel": "中",
+            "co2EquivalentSequestration": 4.4
+        },
+        {
+            "id": "cs_005",
+            "siteId": "site_cs_005",
+            "siteName": "南京老山国家森林公园碳库调查",
+            "location": {
+                "latitude": 32.07,
+                "longitude": 118.58,
+                "address": "江苏省南京市浦口区"
+            },
+            "ecosystemType": "次生阔叶林",
+            "monitoringArea": 30000.0, "monitorDate": "2024-08-01T00:00:00Z", "monitorPerson": "南京林业大学",
+            "monitorMethod": "样地调查法", "abovegroundBiomass": 10.5, "vegetationCarbonStock": 5.2,
+            "soilCarbonStock": 450.0, "totalCarbonStock": 455.2, "annualCarbonSequestration": 0.5,
+            "forestCoverage": 1.0, "averageTreeHeight": 0.1, "treeDensity": 1000000, "carbonSinkLevel": "高",
+            "co2EquivalentSequestration": 1.83
+        },
+        {
+            "id": "cs_006",
+            "siteId": "site_cs_006",
+            "siteName": "徐州采煤塌陷地生态修复碳汇",
+            "location": {
+                "latitude": 34.26,
+                "longitude": 117.18,
+                "address": "江苏省徐州市贾汪区"
+            },
+            "ecosystemType": "人工湿地生态系统",
+            "monitoringArea": 15000.0, "monitorDate": "2024-11-25T00:00:00Z", "monitorPerson": "中国矿业大学",
+            "monitorMethod": "综合评估法", "abovegroundBiomass": 45.7, "vegetationCarbonStock": 22.8,
+            "soilCarbonStock": 55.1, "totalCarbonStock": 77.9, "annualCarbonSequestration": 1.5,
+            "forestCoverage": 60.0, "averageTreeHeight": 6.0, "treeDensity": 1800, "carbonSinkLevel": "中",
+            "co2EquivalentSequestration": 5.5
+        }
+    ]
+}

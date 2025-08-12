@@ -1,0 +1,132 @@
+{
+    "waterQualityData": [
+        {
+            "id": "water_001",
+            "stationId": "water_station_001",
+            "stationName": "长江南京段监测点",
+            "location": {
+                "latitude": 32.08,
+                "longitude": 118.75,
+                "address": "江苏省南京市下关长江江面"
+            },
+            "monitorTime": "2025-03-15T09:00:00Z",
+            "waterTemperature": 18.5, "ph": 7.8, "dissolvedOxygen": 8.5, "cod": 15.2, "permanganateIndex": 4.5,
+            "ammoniaNitrogen": 0.25, "totalPhosphorus": 0.09, "totalNitrogen": 1.1, "turbidity": 15.0,
+            "lead": 0.005, "mercury": 0.0001, "cadmium": 0.001, "chromium": 0.01, "totalColiform": 900,
+            "fecalColiform": 150, "waterQualityLevel": "II类", "qualityDescription": "水质良好",
+            "suitableUse": "渔业用水区及游泳区", "monitorPerson": "李工", "weatherCondition": "晴"
+        },
+        {
+            "id": "water_002",
+            "stationId": "water_station_002",
+            "stationName": "无锡太湖蓝藻爆发区",
+            "location": {
+                "latitude": 31.50,
+                "longitude": 120.22,
+                "address": "江苏省无锡市滨湖区太湖贡湖湾"
+            },
+            "monitorTime": "2024-08-22T14:30:00Z",
+            "waterTemperature": 29.8, "ph": 8.5, "dissolvedOxygen": 4.2, "cod": 35.8, "permanganateIndex": 8.2,
+            "ammoniaNitrogen": 1.5, "totalPhosphorus": 0.35, "totalNitrogen": 2.8, "turbidity": 45.5,
+            "lead": 0.015, "mercury": 0.0002, "cadmium": 0.003, "chromium": 0.02, "totalColiform": 25000,
+            "fecalColiform": 8000, "waterQualityLevel": "V类", "qualityDescription": "水体富营养化严重",
+            "suitableUse": "农业用水区", "monitorPerson": "张研究员", "weatherCondition": "晴，微风"
+        },
+        {
+            "id": "water_003",
+            "stationId": "water_station_003",
+            "stationName": "扬州瘦西湖水源地",
+            "location": {
+                "latitude": 32.41,
+                "longitude": 119.42,
+                "address": "江苏省扬州市瘦西湖"
+            },
+            "monitorTime": "2025-01-30T10:00:00Z",
+            "waterTemperature": 4.5, "ph": 7.2, "dissolvedOxygen": 9.8, "cod": 10.1, "permanganateIndex": 2.1,
+            "ammoniaNitrogen": 0.1, "totalPhosphorus": 0.015, "totalNitrogen": 0.5, "turbidity": 5.2,
+            "lead": 0.001, "mercury": 0.00005, "cadmium": 0.0005, "chromium": 0.005, "totalColiform": 200,
+            "fecalColiform": 20, "waterQualityLevel": "I类", "qualityDescription": "水质优良",
+            "suitableUse": "各类用水", "monitorPerson": "水务局监测组", "weatherCondition": "阴"
+        },
+        {
+            "id": "water_004",
+            "stationId": "water_station_004",
+            "stationName": "京杭大运河淮安段",
+            "location": {
+                "latitude": 33.60,
+                "longitude": 119.02,
+                "address": "江苏省淮安市清江浦区"
+            },
+            "monitorTime": "2024-10-05T15:00:00Z",
+            "waterTemperature": 15.2, "ph": 8.1, "dissolvedOxygen": 6.5, "cod": 25.3, "permanganateIndex": 6.8,
+            "ammoniaNitrogen": 0.8, "totalPhosphorus": 0.21, "totalNitrogen": 1.9, "turbidity": 150.5,
+            "lead": 0.02, "mercury": 0.0001, "cadmium": 0.002, "chromium": 0.03, "totalColiform": 15000,
+            "fecalColiform": 4000, "waterQualityLevel": "IV类", "qualityDescription": "主要适用于工业用水区",
+            "suitableUse": "工业用水", "monitorPerson": "大运河管理处", "weatherCondition": "多云"
+        },
+        {
+            "id": "water_005",
+            "stationId": "water_station_005",
+            "stationName": "洪泽湖湖心区",
+            "location": {
+                "latitude": 33.33,
+                "longitude": 118.83,
+                "address": "江苏省宿迁市泗洪县洪泽湖湿地"
+            },
+            "monitorTime": "2024-12-25T11:00:00Z",
+            "waterTemperature": 21.5, "ph": 7.5, "dissolvedOxygen": 7.1, "cod": 18.9, "permanganateIndex": 5.2,
+            "ammoniaNitrogen": 0.5, "totalPhosphorus": 0.15, "totalNitrogen": 1.5, "turbidity": 22.8,
+            "lead": 0.01, "mercury": 0.0001, "cadmium": 0.0015, "chromium": 0.018, "totalColiform": 8000,
+            "fecalColiform": 2000, "waterQualityLevel": "III类", "qualityDescription": "适用于集中式饮用水源地",
+            "suitableUse": "渔业、游泳", "monitorPerson": "洪泽湖渔业管理委员会", "weatherCondition": "晴"
+        },
+        {
+            "id": "water_006",
+            "stationId": "water_station_006",
+            "stationName": "常州某地下水监测井",
+            "location": {
+                "latitude": 31.81,
+                "longitude": 119.97,
+                "address": "江苏省常州市钟楼区某地下水监测井"
+            },
+            "monitorTime": "2024-09-01T10:20:00Z",
+            "waterTemperature": 14.1, "ph": 7.4, "dissolvedOxygen": 6.1, "cod": 5.5, "permanganateIndex": 1.5,
+            "ammoniaNitrogen": 0.05, "totalPhosphorus": 0.02, "totalNitrogen": 2.5, "turbidity": 3.1,
+            "lead": 0.002, "mercury": 0.00001, "cadmium": 0.0008, "chromium": 0.008, "totalColiform": 50,
+            "fecalColiform": 5, "waterQualityLevel": "II类", "qualityDescription": "地下水水质良好",
+            "suitableUse": "生活饮用水", "monitorPerson": "市水文总站", "weatherCondition": "-"
+        },
+        {
+            "id": "water_007",
+            "stationId": "water_station_007",
+            "stationName": "连云港近海监测点",
+            "location": {
+                "latitude": 34.85,
+                "longitude": 119.55,
+                "address": "江苏省连云港市连云区近海"
+            },
+            "monitorTime": "2025-02-28T13:00:00Z",
+            "waterTemperature": 12.3, "ph": 7.9, "dissolvedOxygen": 9.1, "cod": 12.5, "permanganateIndex": 3.1,
+            "ammoniaNitrogen": 0.15, "totalPhosphorus": 0.05, "totalNitrogen": 0.9, "turbidity": 8.5,
+            "lead": 0.003, "mercury": 0.00008, "cadmium": 0.0009, "chromium": 0.009, "totalColiform": 500,
+            "fecalColiform": 80, "waterQualityLevel": "II类", "qualityDescription": "水质优良",
+            "suitableUse": "饮用水源地", "monitorPerson": "省海洋环境监测中心", "weatherCondition": "多云"
+        },
+        {
+            "id": "water_008",
+            "stationId": "water_station_008",
+            "stationName": "高邮湖入湖口",
+            "location": {
+                "latitude": 32.79,
+                "longitude": 119.45,
+                "address": "江苏省扬州市高邮市"
+            },
+            "monitorTime": "2024-07-15T16:00:00Z",
+            "waterTemperature": 25.1, "ph": 8.2, "dissolvedOxygen": 5.1, "cod": 28.9, "permanganateIndex": 7.5,
+            "ammoniaNitrogen": 1.2, "totalPhosphorus": 0.28, "totalNitrogen": 2.5, "turbidity": 35.2,
+            "lead": 0.018, "mercury": 0.00015, "cadmium": 0.0025, "chromium": 0.022, "totalColiform": 18000,
+            "fecalColiform": 5000, "waterQualityLevel": "IV类", "qualityDescription": "水质较差，总磷超标",
+            "suitableUse": "景观用水", "monitorPerson": "高邮湖渔业管理委员会办公室", "weatherCondition": "雷阵雨"
+        }
+    ]
+}

@@ -1,0 +1,124 @@
+{
+    "biodiversityData": [
+        {
+            "id": "bio_001",
+            "surveyId": "survey_001",
+            "surveyName": "南京紫金山春季鸟类调查",
+            "location": {
+                "latitude": 32.07,
+                "longitude": 118.85,
+                "address": "江苏省南京市玄武区紫金山风景区"
+            },
+            "ecosystemType": "城市森林生态系统",
+            "surveyArea": 580.5, "surveyDate": "2024-09-25T00:00:00Z", "surveyPerson": "南京大学环境学院",
+            "surveyMethod": "样线调查法", "totalPlantSpecies": 120, "totalAnimalSpecies": 158,
+            "mammalsSpecies": 12, "birdsSpecies": 95, "shannonIndex": 3.45, "simpsonIndex": 0.88,
+            "ecosystemHealthLevel": "健康", "vegetationCoverage": 75.0, "threatLevel": "低"
+        },
+        {
+            "id": "bio_002",
+            "surveyId": "survey_002",
+            "surveyName": "苏州太湖湿地公园调查",
+            "location": {
+                "latitude": 31.25,
+                "longitude": 120.50,
+                "address": "江苏省苏州市高新区太湖大道"
+            },
+            "ecosystemType": "湿地生态系统",
+            "surveyArea": 1250.8, "surveyDate": "2024-11-10T00:00:00Z", "surveyPerson": "苏州生态环境局",
+            "surveyMethod": "红外相机陷阱法", "totalPlantSpecies": 850, "totalAnimalSpecies": 210,
+            "mammalsSpecies": 45, "birdsSpecies": 150, "shannonIndex": 4.12, "simpsonIndex": 0.92,
+            "ecosystemHealthLevel": "非常健康", "vegetationCoverage": 92.5, "threatLevel": "中"
+        },
+        {
+            "id": "bio_003",
+            "surveyId": "survey_003",
+            "surveyName": "盐城大丰麋鹿保护区调查",
+            "location": {
+                "latitude": 33.20,
+                "longitude": 120.85,
+                "address": "江苏省盐城市大丰区麋鹿国家级自然保护区"
+            },
+            "ecosystemType": "沿海滩涂生态系统",
+            "surveyArea": 2500.0, "surveyDate": "2024-08-15T00:00:00Z", "surveyPerson": "复旦大学生命科学学院",
+            "surveyMethod": "样方法", "totalPlantSpecies": 350, "totalAnimalSpecies": 85,
+            "mammalsSpecies": 25, "birdsSpecies": 40, "shannonIndex": 2.98, "simpsonIndex": 0.85,
+            "ecosystemHealthLevel": "亚健康", "vegetationCoverage": 65.8, "threatLevel": "高"
+        },
+        {
+            "id": "bio_004",
+            "surveyId": "survey_004",
+            "surveyName": "无锡蠡园公园昆虫多样性评估",
+            "location": {
+                "latitude": 31.53,
+                "longitude": 120.27,
+                "address": "江苏省无锡市滨湖区蠡园公园"
+            },
+            "ecosystemType": "城市生态系统",
+            "surveyArea": 15.2, "surveyDate": "2025-01-05T00:00:00Z", "surveyPerson": "江南大学环境科学系",
+            "surveyMethod": "灯光诱捕法", "totalPlantSpecies": 210, "totalAnimalSpecies": 180,
+            "mammalsSpecies": 5, "birdsSpecies": 35, "shannonIndex": 2.15, "simpsonIndex": 0.75,
+            "ecosystemHealthLevel": "一般", "vegetationCoverage": 85.0, "threatLevel": "中"
+        },
+        {
+            "id": "bio_005",
+            "surveyId": "survey_005",
+            "surveyName": "徐州潘安湖湿地大型真菌调查",
+            "location": {
+                "latitude": 34.38,
+                "longitude": 117.35,
+                "address": "江苏省徐州市贾汪区潘安湖国家湿地公园"
+            },
+            "ecosystemType": "湿地生态系统",
+            "surveyArea": 500.0, "surveyDate": "2024-07-20T00:00:00Z", "surveyPerson": "江苏师范大学生命科学学院",
+            "surveyMethod": "穿越线调查法", "totalPlantSpecies": 1200, "totalAnimalSpecies": 500,
+            "mammalsSpecies": 60, "birdsSpecies": 250, "shannonIndex": 5.2, "simpsonIndex": 0.96,
+            "ecosystemHealthLevel": "非常健康", "vegetationCoverage": 98.0, "threatLevel": "低"
+        },
+        {
+            "id": "bio_006",
+            "surveyId": "survey_006",
+            "surveyName": "连云港海滨底栖生物调查",
+            "location": {
+                "latitude": 34.75,
+                "longitude": 119.45,
+                "address": "江苏省连云港市连云区沿海"
+            },
+            "ecosystemType": "海洋生态系统",
+            "surveyArea": 100.0, "surveyDate": "2024-10-05T00:00:00Z", "surveyPerson": "中国海洋大学",
+            "surveyMethod": "沉积物采样", "totalPlantSpecies": 50, "totalAnimalSpecies": 250,
+            "mammalsSpecies": 2, "birdsSpecies": 80, "shannonIndex": 2.8, "simpsonIndex": 0.82,
+            "ecosystemHealthLevel": "健康", "vegetationCoverage": 20.0, "threatLevel": "中"
+        },
+        {
+            "id": "bio_007",
+            "surveyId": "survey_007",
+            "surveyName": "扬州瘦西湖植物调查",
+            "location": {
+                "latitude": 32.41,
+                "longitude": 119.42,
+                "address": "江苏省扬州市邗江区瘦西湖风景区"
+            },
+            "ecosystemType": "湖泊生态系统",
+            "surveyArea": 300.0, "surveyDate": "2024-08-01T00:00:00Z", "surveyPerson": "扬州大学园艺与植保学院",
+            "surveyMethod": "样方法", "totalPlantSpecies": 150, "totalAnimalSpecies": 45,
+            "mammalsSpecies": 15, "birdsSpecies": 20, "shannonIndex": 2.5, "simpsonIndex": 0.8,
+            "ecosystemHealthLevel": "健康", "vegetationCoverage": 40.0, "threatLevel": "低"
+        },
+        {
+            "id": "bio_008",
+            "surveyId": "survey_008",
+            "surveyName": "镇江金山公园植被调查",
+            "location": {
+                "latitude": 32.21,
+                "longitude": 119.42,
+                "address": "江苏省镇江市润州区金山风景区"
+            },
+            "ecosystemType": "城市公园生态系统",
+            "surveyArea": 80.0, "surveyDate": "2024-09-10T00:00:00Z", "surveyPerson": "江苏大学环境与安全工程学院",
+            "surveyMethod": "样带法", "totalPlantSpecies": 80, "totalAnimalSpecies": 30,
+            "mammalsSpecies": 10, "birdsSpecies": 12, "shannonIndex": 1.9, "simpsonIndex": 0.7,
+            "ecosystemHealthLevel": "一般", "vegetationCoverage": 15.0, "threatLevel": "中"
+        }
+    ]
+}

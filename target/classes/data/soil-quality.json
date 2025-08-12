@@ -1,0 +1,124 @@
+{
+    "soilQualityData": [
+        {
+            "id": "soil_001",
+            "siteId": "site_001",
+            "siteName": "徐州丰县苹果园采样点",
+            "location": {
+                "latitude": 34.70,
+                "longitude": 116.58,
+                "address": "江苏省徐州市丰县"
+            },
+            "measureTime": "2024-10-10T10:00:00Z",
+            "soilType": "黄潮土", "ph": 6.5, "organicMatter": 5.8, "totalNitrogen": 0.22,
+            "availablePhosphorus": 35.5, "availablePotassium": 210.0,
+            "heavyMetals": {"lead": 12.5, "cadmium": 0.05, "mercury": 0.02, "arsenic": 3.5, "chromium": 35.1},
+            "soilMoisture": 28.5, "soilTemperature": 12.5, "conductivity": 0.45, "qualityLevel": "优", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_002",
+            "siteId": "site_002",
+            "siteName": "苏州昆山水稻种植基地",
+            "location": {
+                "latitude": 31.38,
+                "longitude": 120.95,
+                "address": "江苏省苏州市昆山市巴城镇"
+            },
+            "measureTime": "2024-11-20T09:30:00Z",
+            "soilType": "水稻土", "ph": 6.8, "organicMatter": 4.2, "totalNitrogen": 0.18,
+            "availablePhosphorus": 28.9, "availablePotassium": 178.3,
+            "heavyMetals": {"lead": 15.2, "cadmium": 0.09, "mercury": 0.06, "arsenic": 4.8, "chromium": 38.9},
+            "soilMoisture": 35.2, "soilTemperature": 16.5, "conductivity": 0.52, "qualityLevel": "优", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_003",
+            "siteId": "site_003",
+            "siteName": "南京江宁茶叶园土壤监测",
+            "location": {
+                "latitude": 31.95,
+                "longitude": 118.85,
+                "address": "江苏省南京市江宁区黄龙岘茶文化村"
+            },
+            "measureTime": "2025-01-15T14:00:00Z",
+            "soilType": "黄棕壤", "ph": 5.2, "organicMatter": 2.1, "totalNitrogen": 0.11,
+            "availablePhosphorus": 15.8, "availablePotassium": 95.5,
+            "heavyMetals": {"lead": 25.8, "cadmium": 0.15, "mercury": 0.08, "arsenic": 7.2, "chromium": 55.3},
+            "soilMoisture": 22.1, "soilTemperature": 20.2, "conductivity": 0.31, "qualityLevel": "中等", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_004",
+            "siteId": "site_004",
+            "siteName": "南京玄武湖公园绿地监测点",
+            "location": {
+                "latitude": 32.07,
+                "longitude": 118.80,
+                "address": "江苏省南京市玄武湖公园"
+            },
+            "measureTime": "2024-12-01T11:00:00Z",
+            "soilType": "人工混合土", "ph": 7.5, "organicMatter": 3.5, "totalNitrogen": 0.15,
+            "availablePhosphorus": 25.1, "availablePotassium": 150.8,
+            "heavyMetals": {"lead": 45.5, "cadmium": 0.21, "mercury": 0.12, "arsenic": 8.9, "chromium": 60.1},
+            "soilMoisture": 18.9, "soilTemperature": 8.9, "conductivity": 0.65, "qualityLevel": "良", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_005",
+            "siteId": "site_005",
+            "siteName": "连云港海滨盐碱地采样",
+            "location": {
+                "latitude": 34.75,
+                "longitude": 119.45,
+                "address": "江苏省连云港市连云区海滨"
+            },
+            "measureTime": "2024-08-30T15:30:00Z",
+            "soilType": "盐土", "ph": 8.2, "organicMatter": 1.2, "totalNitrogen": 0.08,
+            "availablePhosphorus": 10.2, "availablePotassium": 120.3,
+            "heavyMetals": {"lead": 10.1, "cadmium": 0.04, "mercury": 0.01, "arsenic": 2.1, "chromium": 28.7},
+            "soilMoisture": 12.5, "soilTemperature": 25.8, "conductivity": 0.22, "qualityLevel": "差", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_006",
+            "siteId": "site_006",
+            "siteName": "镇江某废弃化工区土壤监测",
+            "location": {
+                "latitude": 32.18,
+                "longitude": 119.50,
+                "address": "江苏省镇江市丹徒区某废弃工业园"
+            },
+            "measureTime": "2024-11-11T12:00:00Z",
+            "soilType": "淋溶土", "ph": 4.8, "organicMatter": 1.5, "totalNitrogen": 0.09,
+            "availablePhosphorus": 8.5, "availablePotassium": 88.0,
+            "heavyMetals": {"lead": 350.2, "cadmium": 5.3, "mercury": 0.5, "arsenic": 40.1, "chromium": 75.4},
+            "soilMoisture": 25.3, "soilTemperature": 19.8, "conductivity": 0.88, "qualityLevel": "重度污染", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_007",
+            "siteId": "site_007",
+            "siteName": "无锡宜兴丘陵地区酸性土监测",
+            "location": {
+                "latitude": 31.35,
+                "longitude": 119.82,
+                "address": "江苏省无锡市宜兴市山区"
+            },
+            "measureTime": "2025-02-18T11:00:00Z",
+            "soilType": "黄壤", "ph": 4.5, "organicMatter": 3.9, "totalNitrogen": 0.19,
+            "availablePhosphorus": 12.1, "availablePotassium": 110.5,
+            "heavyMetals": {"lead": 33.4, "cadmium": 0.18, "mercury": 0.07, "arsenic": 11.3, "chromium": 65.2},
+            "soilMoisture": 33.1, "soilTemperature": 15.6, "conductivity": 0.41, "qualityLevel": "中等", "sampleDepth": "0-20cm"
+        },
+        {
+            "id": "soil_008",
+            "siteId": "site_008",
+            "siteName": "扬州高邮农田监测",
+            "location": {
+                "latitude": 32.79,
+                "longitude": 119.45,
+                "address": "江苏省扬州市高邮市现代农业示范园"
+            },
+            "measureTime": "2024-10-25T09:00:00Z",
+            "soilType": "潮土", "ph": 7.1, "organicMatter": 2.8, "totalNitrogen": 0.14,
+            "availablePhosphorus": 45.2, "availablePotassium": 180.1,
+            "heavyMetals": {"lead": 28.9, "cadmium": 0.11, "mercury": 0.05, "arsenic": 6.3, "chromium": 44.8},
+            "soilMoisture": 31.5, "soilTemperature": 17.8, "conductivity": 0.58, "qualityLevel": "良", "sampleDepth": "0-20cm"
+        }
+    ]
+}
